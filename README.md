@@ -1,7 +1,8 @@
 # Desk-Box
 So desk box is a small device with an esp32 and a DHT 11 temperature and humidity sensor which will display the temp and humidity inside my room on a TFT Display. This is mainly monitor the humidity when working in my room and see if it is under control and not above certain limits which may hard my laptop and 3d printer.
 
-<img width="875" height="610" alt="Screenshot 2026-11-28 153136" src="https://github.com/user-attachments/assets/4e4a75c8-1116-4f4e-aaa7-02025a6e14ce" />
+<img width="764" height="514" alt="Screenshot 2026-11-28 212736" src="https://github.com/user-attachments/assets/3ae941ae-3d58-46fd-babc-743f97536847" />
+
 <img width="610" height="334" alt="image" src="https://github.com/user-attachments/assets/1e309e83-ba72-4e0c-9687-138af542b921" />
 <img width="633" height="344" alt="image" src="https://github.com/user-attachments/assets/3388b9b5-eeb6-4790-9d1a-7e25c6ff96fc" />
 
