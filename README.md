@@ -50,7 +50,7 @@ You have successfull made yourself a desk box
 | Item | Qty | Est. Cost (USD) | Notes |
 | :--- | :---: | :---: | :--- |
 | ESP32 Dev Board | 1 | $4.00 – $7.00 | Main microcontroller |
-| DHT11 Temperature & Humidity Sensor | 1 | $1.50 – $3.00 | Room temp & humidity sensor (`GPIO 15`) |
-| 1.3 inch OLED Display | 1 | $2.50 – $5.00 | 128×64 display (`SDA = GPIO 21`, `SCL = GPIO 22`) |
+| DHT11 Temperature & Humidity Sensor | 1 | $1.50 – $3.00 |
+| 1.3 inch OLED Display | 1 | $2.50 – $5.00 | 128×64 display |
 | 3D-Printed Enclosure (~40g filament) | 1 set (~40 g) | $0.50 – $1.50 | Custom Fusion 360 case (~40 g filament usage) |
-| **Rough Total** | | **$8.50 – $18.00** | Replace with exact vendor links & prices in `BOM.csv` |
+| **Rough Total** | | **$8.50 – $18.00** |
